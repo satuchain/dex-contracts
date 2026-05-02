@@ -1,0 +1,20 @@
+{
+  "name": "satuchain-dex-contracts",
+  "version": "1.0.0",
+  "description": "SatuChain DEX smart contracts (Router, Factory, Pair, Farms, Staking, Aggregator, Locker, Marketplace).",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "deploy:router": "hardhat run scripts/deploy-router.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
